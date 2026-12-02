@@ -9,6 +9,7 @@ return {
       "shfmt",
       "stylua",
       "tree-sitter-cli",
+      "typos-lsp",
       "zuban",
     },
   },
