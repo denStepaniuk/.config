@@ -6,6 +6,9 @@ return {
     },
     diagnostics = {
       virtual_text = false,
+      float = {
+        border = "single",
+      },
     },
     servers = {
       ruff = {
